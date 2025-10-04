@@ -107,7 +107,7 @@ const Footer = () => (
             <div
               className="flex flex-row gap-2 cursor-pointer"
               onClick={() =>
-                window.open("https://github.com/", "_blank")
+                window.open("https://github.com/theapicommindia", "_blank")
               }
             >
               <Github />
